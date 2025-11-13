@@ -30,11 +30,11 @@ server:
     include-binding-errors: always
 
 paystack:
-  secret-key: secret key here
-  public-key: public key here
+  secret-key: your secret key
+  public-key: your public key
   base-url: https://api.paystack.co
-  callback-url: call back url
-  webhook-url: webhook url
+  callback-url: https://b1hq3nmr-3000.uks1.devtunnels.ms/callback
+  webhook-url: https://b1hq3nmr-8080.uks1.devtunnels.ms/api/payments/webhook
 
 logging:
   level:
