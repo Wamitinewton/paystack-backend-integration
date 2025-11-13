@@ -1,0 +1,44 @@
+spring:
+  application:
+    name: paystack-integration
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/paystack_db
+    username: postgres
+    password: Wamiti@55
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+    open-in-view: false
+
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+    time-zone: UTC
+
+server:
+  port: 8080
+  error:
+    include-message: always
+    include-binding-errors: always
+
+paystack:
+  secret-key: secret key here
+  public-key: public key here
+  base-url: https://api.paystack.co
+  callback-url: call back url
+  webhook-url: webhook url
+
+logging:
+  level:
+    com.payment: INFO
+    org.springframework.web: INFO
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
